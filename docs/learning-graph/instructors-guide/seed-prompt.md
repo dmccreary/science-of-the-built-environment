@@ -27,5 +27,5 @@ The following prompt was given to Dan McCreary (using Claude Sonnet 5.5) on Frid
 
 You can also access the log files that were used to see how this textbook was generated.
 
-- [Log Files](https://github.com/dmccreary/science-of-the-built-envrionment/tree/main/logs)
-- [Initialize Textbook Session](https://github.com/dmccreary/science-of-the-built-envrionment/blob/main/logs/init-textbook.md)
+- [Log Files](https://github.com/dmccreary/science-of-the-built-environment/tree/main/logs)
+- [Initialize Textbook Session](https://github.com/dmccreary/science-of-the-built-environment/blob/main/logs/init-textbook.md)

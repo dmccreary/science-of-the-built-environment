@@ -20,7 +20,7 @@ bloom_level: Apply, Evaluate
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/embodied-carbon-beam-comparison/main.html" width="100%" height="802" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/embodied-carbon-beam-comparison/main.html" width="100%" height="802" scrolling="no"></iframe>
 ```
 
 ## Description

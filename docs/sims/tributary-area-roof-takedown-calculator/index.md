@@ -20,7 +20,7 @@ bloom_level: Apply, Understand
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/tributary-area-roof-takedown-calculator/main.html" width="100%" height="572" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/tributary-area-roof-takedown-calculator/main.html" width="100%" height="572" scrolling="no"></iframe>
 ```
 
 ## Description

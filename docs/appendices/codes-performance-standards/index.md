@@ -67,8 +67,8 @@ Type: microsim
 **sim-id:** code-adoption-authority-chain<br/>
 **Library:** p5.js<br/>
 **Status:** Reused<br/>
-**Source:** https://dmccreary.github.io/science-of-the-built-envrionment/sims/code-adoption-authority-chain/<br/>
-**Source Repo:** https://github.com/dmccreary/science-of-the-built-envrionment<br/>
+**Source:** https://dmccreary.github.io/science-of-the-built-environment/sims/code-adoption-authority-chain/<br/>
+**Source Repo:** https://github.com/dmccreary/science-of-the-built-environment<br/>
 **Bloom Level:** Understand<br/>
 **Bloom Verb:** explain<br/>
 **Learning Objective:** The learner will explain how a model code becomes enforceable law and trace which layers of rules apply to a Minnesota project.

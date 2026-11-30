@@ -15,7 +15,7 @@ from pathlib import Path
 
 SHARED_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SHARED_DIR.parent.parent
-SITE_BASE = "https://dmccreary.github.io/science-of-the-built-envrionment/sims"
+SITE_BASE = "https://dmccreary.github.io/science-of-the-built-environment/sims"
 
 MAIN_HTML = """<!DOCTYPE html>
 <html lang="en">

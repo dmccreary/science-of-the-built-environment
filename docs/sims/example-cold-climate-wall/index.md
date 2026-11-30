@@ -21,7 +21,7 @@ csi: ["07 46 00 Siding", "07 25 00 Weather Barriers", "07 21 00 Thermal Insulati
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/example-cold-climate-wall/main.html" width="100%" height="776" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/example-cold-climate-wall/main.html" width="100%" height="776" scrolling="no"></iframe>
 ```
 
 ## Description

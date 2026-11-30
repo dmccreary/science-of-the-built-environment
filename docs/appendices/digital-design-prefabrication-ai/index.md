@@ -62,8 +62,8 @@ Type: microsim
 **sim-id:** ceiling-coordination-clash-explorer<br/>
 **Library:** p5.js<br/>
 **Status:** Reused<br/>
-**Source:** https://dmccreary.github.io/science-of-the-built-envrionment/sims/ceiling-coordination-clash-explorer/<br/>
-**Source Repo:** https://github.com/dmccreary/science-of-the-built-envrionment<br/>
+**Source:** https://dmccreary.github.io/science-of-the-built-environment/sims/ceiling-coordination-clash-explorer/<br/>
+**Source Repo:** https://github.com/dmccreary/science-of-the-built-environment<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** examine<br/>
 **Learning Objective:** The learner will examine a ceiling cross-section to find clashes among structure, ducts, pipes, cable tray, and lights, and propose a routing that resolves them in the priority order of systems.

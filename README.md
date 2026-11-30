@@ -2,7 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
-[![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/science-of-the-built-envrionment/)
+[![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/science-of-the-built-environment/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
 [![OpenAI ChatGPT](https://img.shields.io/badge/Images%20by-OpenAI%20ChatGPT-412991?logo=openai&logoColor=white)](https://chatgpt.com/)
@@ -10,14 +10,14 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 <p align="center">
-  <a href="https://dmccreary.github.io/science-of-the-built-envrionment/">
+  <a href="https://dmccreary.github.io/science-of-the-built-environment/">
     <img src="docs/img/cover.png" alt="The Science of the Built Environment Cover" width="100%">
   </a>
 </p>
 
 ## View the Live Site
 
-Visit the interactive textbook at: **[https://dmccreary.github.io/science-of-the-built-envrionment/](https://dmccreary.github.io/science-of-the-built-envrionment/)**
+Visit the interactive textbook at: **[https://dmccreary.github.io/science-of-the-built-environment/](https://dmccreary.github.io/science-of-the-built-environment/)**
 
 ## Overview
 
@@ -123,7 +123,7 @@ The chapters are:
 
 - **Infographic Posters**: 20 one-page visual summaries of the big ideas in the book, such as the
   load path, the four control layers, the Swiss cheese model of building failure, and the six
-  shearing layers. Browse them in the [Poster Gallery](https://dmccreary.github.io/science-of-the-built-envrionment/posters/).
+  shearing layers. Browse them in the [Poster Gallery](https://dmccreary.github.io/science-of-the-built-environment/posters/).
 
 - **Learning Graph Viewer**: A vis-network interactive concept visualization tool enabling students
   and instructors to explore concept dependencies, prerequisites, and learning paths.
@@ -167,8 +167,8 @@ appendices and their MicroSims are newly added and still under review.
 Clone the repository and install required dependencies:
 
 ```bash
-git clone https://github.com/dmccreary/science-of-the-built-envrionment.git
-cd science-of-the-built-envrionment
+git clone https://github.com/dmccreary/science-of-the-built-environment.git
+cd science-of-the-built-environment
 pip install mkdocs mkdocs-material
 ```
 
@@ -207,7 +207,7 @@ mkdocs gh-deploy
 ## Repository Structure
 
 ```text
-science-of-the-built-envrionment/
+science-of-the-built-environment/
 ├── docs/                                # Documentation source files
 │   ├── chapters/                        # 21 textbook chapters
 │   │   ├── 01-intro-terminology/
@@ -263,7 +263,7 @@ Contributions, feedback, and corrections are warmly welcomed! To contribute:
 If you find a typo, broken link, technical inaccuracies, or have suggestions for new MicroSims,
 please report them using GitHub Issues:
 
-[GitHub Issues](https://github.com/dmccreary/science-of-the-built-envrionment/issues)
+[GitHub Issues](https://github.com/dmccreary/science-of-the-built-environment/issues)
 
 When filing an issue, please include:
 
@@ -304,7 +304,7 @@ See [`docs/license.md`](./docs/license.md) for full terms.
 
 - LinkedIn: [https://www.linkedin.com/in/danmccreary/](https://www.linkedin.com/in/danmccreary/)
 - GitHub: [@dmccreary](https://github.com/dmccreary)
-- Repository: [https://github.com/dmccreary/science-of-the-built-envrionment](https://github.com/dmccreary/science-of-the-built-envrionment)
+- Repository: [https://github.com/dmccreary/science-of-the-built-environment](https://github.com/dmccreary/science-of-the-built-environment)
 
 ## How to Cite
 
@@ -312,7 +312,7 @@ If you reference or adopt this textbook in your coursework or research, please c
 
 ```text
 McCreary, D. (2026). The Science of the Built Environment: An Interactive Intelligent Textbook.
-https://dmccreary.github.io/science-of-the-built-envrionment/
+https://dmccreary.github.io/science-of-the-built-environment/
 ```
 
 BibTeX:
@@ -323,6 +323,6 @@ BibTeX:
   author    = {McCreary, Dan},
   year      = {2026},
   publisher = {GitHub Pages},
-  url       = {https://dmccreary.github.io/science-of-the-built-envrionment/}
+  url       = {https://dmccreary.github.io/science-of-the-built-environment/}
 }
 ```

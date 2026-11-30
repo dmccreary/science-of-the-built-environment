@@ -20,7 +20,7 @@ bloom_level: Apply, Understand
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/glulam-char-section-explorer/main.html" width="100%" height="542" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/glulam-char-section-explorer/main.html" width="100%" height="542" scrolling="no"></iframe>
 ```
 
 ## Description

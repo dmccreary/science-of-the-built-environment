@@ -82,15 +82,15 @@ If you reference this textbook in academic work, curriculum proposals, lesson pl
 
 **APA (7th edition)**
 
-McCreary, D. (2026). *The Science of the Built Environment*. https://dmccreary.github.io/science-of-the-built-envrionment/
+McCreary, D. (2026). *The Science of the Built Environment*. https://dmccreary.github.io/science-of-the-built-environment/
 
 **Chicago (17th edition)**
 
-McCreary, Dan. 2026. *The Science of the Built Environment*. https://dmccreary.github.io/science-of-the-built-envrionment/.
+McCreary, Dan. 2026. *The Science of the Built Environment*. https://dmccreary.github.io/science-of-the-built-environment/.
 
 **MLA (9th edition)**
 
-McCreary, Dan. *The Science of the Built Environment*. 2026, dmccreary.github.io/science-of-the-built-envrionment/.
+McCreary, Dan. *The Science of the Built Environment*. 2026, dmccreary.github.io/science-of-the-built-environment/.
 
 **BibTeX**
 
@@ -99,14 +99,14 @@ McCreary, Dan. *The Science of the Built Environment*. 2026, dmccreary.github.io
   title     = {The Science of the Built Environment},
   author    = {McCreary, Dan},
   year      = {2026},
-  url       = {https://dmccreary.github.io/science-of-the-built-envrionment/},
+  url       = {https://dmccreary.github.io/science-of-the-built-environment/},
   note      = {Interactive intelligent textbook}
 }
 ```
 
 To cite a specific chapter, append the chapter number and title — for example:
 
-McCreary, D. (2026). Chapter 1: Introduction to the Built Environment and Construction Terminology. In *The Science of the Built Environment*. https://dmccreary.github.io/science-of-the-built-envrionment/chapters/01-intro-terminology/
+McCreary, D. (2026). Chapter 1: Introduction to the Built Environment and Construction Terminology. In *The Science of the Built Environment*. https://dmccreary.github.io/science-of-the-built-environment/chapters/01-intro-terminology/
 
 ## License
 

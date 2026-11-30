@@ -20,7 +20,7 @@ bloom_level: Analyze, Evaluate
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/riverbend-load-path-tracer/main.html" width="100%" height="592" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/riverbend-load-path-tracer/main.html" width="100%" height="592" scrolling="no"></iframe>
 ```
 
 ## Description

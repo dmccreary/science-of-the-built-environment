@@ -1,7 +1,7 @@
 # Session Log: Initializing "The Science of the Built Environment"
 
 **Date:** 2026-10-02 (Minneapolis, CDT)
-**Repo:** `dmccreary/science-of-the-built-envrionment` (empty repo on `main` at start)
+**Repo:** `dmccreary/science-of-the-built-environment` (empty repo on `main` at start)
 **Model:** Claude Sonnet 5.5 in Claude Code (desktop app)
 **Goal:** Go from an empty directory to a deployed intelligent textbook with a learning graph, chapter structure, learning mascot, and a full first chapter.
 
@@ -63,8 +63,8 @@ Prompts are quoted exactly as typed. Where a prompt invoked a slash command, the
 Skill: `book-installer`, feature 0 (`references/init-textbook.md`).
 
 What happened:
-- Checked the directory: empty, repo on `main`, no commits, remote `https://github.com/dmccreary/science-of-the-built-envrionment.git`.
-- Inferred author `Dan McCreary`, GitHub user `dmccreary`, repo name `science-of-the-built-envrionment`, year 2026.
+- Checked the directory: empty, repo on `main`, no commits, remote `https://github.com/dmccreary/science-of-the-built-environment.git`.
+- Inferred author `Dan McCreary`, GitHub user `dmccreary`, repo name `science-of-the-built-environment`, year 2026.
 - Asked three grouped questions (title, description, palette).
 
 ### Prompt 1b: ~12:40 (est.), answers to Claude's questions
@@ -248,7 +248,7 @@ Skill: `chapter-content-generator` v1.10 (sequential mode).
 
 | Item | Result |
 |------|--------|
-| Site | https://dmccreary.github.io/science-of-the-built-envrionment/ |
+| Site | https://dmccreary.github.io/science-of-the-built-environment/ |
 | Branch | `main`, pushed through `419f4f3` |
 | Course description | Score 95/100 |
 | Learning graph | 380 concepts, 606 edges, 12 taxonomy groups, valid DAG |

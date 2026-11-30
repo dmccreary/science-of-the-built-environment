@@ -20,7 +20,7 @@ bloom_level: Analyze
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/pv-monthly-production-explorer/main.html" width="100%" height="628" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/pv-monthly-production-explorer/main.html" width="100%" height="628" scrolling="no"></iframe>
 ```
 
 ## Description

@@ -20,7 +20,7 @@ bloom_level: Apply, Analyze
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/permit-to-occupancy-flow/main.html" width="100%" height="545" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/permit-to-occupancy-flow/main.html" width="100%" height="545" scrolling="no"></iframe>
 ```
 
 ## Description

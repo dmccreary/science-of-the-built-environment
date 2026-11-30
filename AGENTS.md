@@ -31,8 +31,8 @@ inconsistent student experience.
 | | |
 |---|---|
 | Book title | The Science of the Built Environment |
-| Published site | https://dmccreary.github.io/science-of-the-built-envrionment/ |
-| Repository | https://github.com/dmccreary/science-of-the-built-envrionment |
+| Published site | https://dmccreary.github.io/science-of-the-built-environment/ |
+| Repository | https://github.com/dmccreary/science-of-the-built-environment |
 | Site generator | MkDocs Material |
 
 Where things live:
@@ -86,7 +86,7 @@ complex, it needs a MicroSim — do not settle for a wall of text.
   kebab-case id, a `main.html` that can be embedded via `iframe`, and an
   `index.md` lesson page.
 - The published lesson URL is
-  `https://dmccreary.github.io/science-of-the-built-envrionment/sims/<sim-id>/`. Always
+  `https://dmccreary.github.io/science-of-the-built-environment/sims/<sim-id>/`. Always
   include the repo name in the path when you reference a sim.
 - Every `docs/sims/<sim-id>/index.md` needs a `status:` value in its
   frontmatter, which paints a colored dot in the left nav:

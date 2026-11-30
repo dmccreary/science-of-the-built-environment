@@ -21,7 +21,7 @@ csi: ["03 30 00 Cast-in-Place Concrete", "07 21 00 Thermal Insulation", "07 26 0
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/heated-slab-on-grade-layers/main.html" width="100%" height="836" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/heated-slab-on-grade-layers/main.html" width="100%" height="836" scrolling="no"></iframe>
 ```
 
 ## Description

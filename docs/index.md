@@ -105,4 +105,4 @@ Instructors can find classroom tips and customization steps in the
 
 This book is licensed under [CC BY-NC-SA 4.0](license.md) for non-commercial use.
 Questions, corrections, and ideas are welcome on the [Contact](contact.md) page.
-Source and issue tracker: [GitHub](https://github.com/dmccreary/science-of-the-built-envrionment).
+Source and issue tracker: [GitHub](https://github.com/dmccreary/science-of-the-built-environment).

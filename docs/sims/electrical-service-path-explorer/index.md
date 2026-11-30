@@ -20,7 +20,7 @@ bloom_level: Remember, Understand
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/electrical-service-path-explorer/main.html" width="100%" height="502" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/electrical-service-path-explorer/main.html" width="100%" height="502" scrolling="no"></iframe>
 ```
 
 ## Description

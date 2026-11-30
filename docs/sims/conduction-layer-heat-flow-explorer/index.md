@@ -20,7 +20,7 @@ bloom_level: Apply, Analyze
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/conduction-layer-heat-flow-explorer/main.html" width="100%" height="557" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/conduction-layer-heat-flow-explorer/main.html" width="100%" height="557" scrolling="no"></iframe>
 ```
 
 ## Description

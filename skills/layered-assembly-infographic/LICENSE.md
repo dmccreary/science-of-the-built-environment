@@ -34,7 +34,7 @@ The licensor cannot revoke these freedoms as long as you follow the license term
 
 > "Layered Assembly Infographic" skill by Dan McCreary, from *The Science of the
 > Built Environment*
-> (<https://github.com/dmccreary/science-of-the-built-envrionment>), licensed
+> (<https://github.com/dmccreary/science-of-the-built-environment>), licensed
 > under CC BY-NC-SA 4.0.
 
 ## Notices

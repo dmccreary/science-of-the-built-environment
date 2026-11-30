@@ -20,7 +20,7 @@ bloom_level: Analyze, Understand
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/steel-shape-comparison-explorer/main.html" width="100%" height="592" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/steel-shape-comparison-explorer/main.html" width="100%" height="592" scrolling="no"></iframe>
 ```
 
 ## Description

@@ -237,8 +237,8 @@ Type: chart
 **sim-id:** heating-system-energy-comparison<br/>
 **Library:** Chart.js<br/>
 **Status:** Reused<br/>
-**Source:** https://dmccreary.github.io/science-of-the-built-envrionment/sims/heating-system-energy-comparison/<br/>
-**Source Repo:** https://github.com/dmccreary/science-of-the-built-envrionment<br/>
+**Source:** https://dmccreary.github.io/science-of-the-built-environment/sims/heating-system-energy-comparison/<br/>
+**Source Repo:** https://github.com/dmccreary/science-of-the-built-environment<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** compare<br/>
 **Learning Objective:** The learner will compare the input energy that four heating systems need to deliver the same heat and explain why heat pump COP falls as the outdoor temperature falls.

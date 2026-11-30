@@ -74,8 +74,8 @@ Type: microsim
 **sim-id:** glulam-char-section-explorer<br/>
 **Library:** p5.js<br/>
 **Status:** Reused<br/>
-**Source:** https://dmccreary.github.io/science-of-the-built-envrionment/sims/glulam-char-section-explorer/<br/>
-**Source Repo:** https://github.com/dmccreary/science-of-the-built-envrionment<br/>
+**Source:** https://dmccreary.github.io/science-of-the-built-environment/sims/glulam-char-section-explorer/<br/>
+**Source Repo:** https://github.com/dmccreary/science-of-the-built-environment<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** calculate<br/>
 **Learning Objective:** The learner will calculate the remaining section and section modulus of a timber beam after a given fire exposure and explain why larger timber members resist fire better than small ones.

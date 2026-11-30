@@ -646,7 +646,7 @@ You do not need to know these libraries to teach with the book.
 You can place any MicroSim in a **learning management system** (LMS, such as Canvas, Moodle, or Schoology), a Google Site, or any web page. Paste one line of HTML:
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/YOUR-MICROSIM-NAME/main.html"
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/YOUR-MICROSIM-NAME/main.html"
         width="100%" height="500px" scrolling="no"></iframe>
 ```
 
@@ -777,7 +777,7 @@ The book is an open-source project on **GitHub**, a website where software and w
 
 A **GitHub Issue** is like a support ticket: a numbered, public note that reports a bug, asks a question, or suggests a change. To file one:
 
-1. Go to the repository: [dmccreary/science-of-the-built-envrionment](https://github.com/dmccreary/science-of-the-built-envrionment).
+1. Go to the repository: [dmccreary/science-of-the-built-environment](https://github.com/dmccreary/science-of-the-built-environment).
 2. Click the **Issues** tab, then the green **New issue** button.
 3. Give it a clear title, such as "Broken link in Chapter 12 references."
 4. Say which page, what you expected, and what you saw, plus your browser and device if it matters.
@@ -821,7 +821,7 @@ You can make a copy of the book, change it, and publish it as your own site. Thi
 To **fork**, sign in to [github.com](https://github.com), open the repository, and click **Fork** at the top right. To **clone**, install [Git](https://git-scm.com/) and run this in a terminal:
 
 ```bash
-git clone https://github.com/dmccreary/science-of-the-built-envrionment.git
+git clone https://github.com/dmccreary/science-of-the-built-environment.git
 ```
 
 ### Step 2: Edit
@@ -848,7 +848,7 @@ pip install mkdocs mkdocs-material
 mkdocs serve
 ```
 
-Open `http://127.0.0.1:8000/science-of-the-built-envrionment/` in a browser. The page refreshes when you save a file. To check for broken links before publishing, run:
+Open `http://127.0.0.1:8000/science-of-the-built-environment/` in a browser. The page refreshes when you save a file. To check for broken links before publishing, run:
 
 ```bash
 mkdocs build --strict

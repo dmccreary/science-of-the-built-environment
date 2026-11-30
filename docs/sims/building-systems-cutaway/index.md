@@ -20,7 +20,7 @@ bloom_level: Remember, Analyze
 Place the following line in your website to include this MicroSim in your course.
 
 ```html
-<iframe src="https://dmccreary.github.io/science-of-the-built-envrionment/sims/building-systems-cutaway/main.html" width="100%" height="517" scrolling="no"></iframe>
+<iframe src="https://dmccreary.github.io/science-of-the-built-environment/sims/building-systems-cutaway/main.html" width="100%" height="517" scrolling="no"></iframe>
 ```
 
 ## Description
