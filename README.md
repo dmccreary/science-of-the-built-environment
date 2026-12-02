@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/science-of-the-built-environment/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -170,7 +171,11 @@ Clone the repository and install required dependencies:
 git clone https://github.com/dmccreary/science-of-the-built-environment.git
 cd science-of-the-built-environment
 pip install mkdocs mkdocs-material
+pip install zensical
 ```
+
+This project also builds with [Zensical](https://zensical.org), the
+Rust-based successor to MkDocs from the same Material team.
 
 ### Building the Documentation
 
@@ -178,6 +183,7 @@ To build the static site with strict link and navigation checking:
 
 ```bash
 mkdocs build --strict
+# or: zensical build -s
 ```
 
 The compiled output will be generated in the `site/` directory.
@@ -188,6 +194,7 @@ To preview the book locally with live reload during authoring:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Once the server starts, open your web browser to:
@@ -198,11 +205,9 @@ http://localhost:8000
 
 ### Deployment to GitHub Pages
 
-Deploy the compiled book to GitHub Pages with:
-
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Repository Structure
 
@@ -293,6 +298,7 @@ See [`docs/license.md`](./docs/license.md) for full terms.
 
 - **[MkDocs](https://www.mkdocs.org/)** — Fast static documentation generator.
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Comprehensive, responsive documentation theme.
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with.
 - **[Dunwoody College of Technology](https://dunwoody.edu/)** — Technical education in construction sciences.
 - **[vis-network](https://visjs.org/)** — Interactive graph visualization library powering the Learning Graph Viewer.
 - **[p5.js](https://p5js.org/)** — Accessible creative computing framework supporting educational MicroSims.
