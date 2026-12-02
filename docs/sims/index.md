@@ -1,7 +1,7 @@
 ---
 title: "List of MicroSims for The Science of the Built Environment"
 description: "A grid of all 86 interactive MicroSims in The Science of the Built Environment, with a screenshot and description of each."
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 hide:
     toc

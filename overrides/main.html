@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{#
+  Per-page social preview meta tags (og:*/twitter:*), ported from the MkDocs
+  `hooks:` entry at plugins/social_override.py (an `on_post_page` hook) so
+  the same feature works under both MkDocs and Zensical -- `hooks:` entries
+  are silently ignored under Zensical.
+
+  Unlike the zensical-test pilot's bare-bones template, this repo's original
+  hook always emits og:title/description/type/url/twitter:card on every
+  page (not gated on `image:` being present), pads the homepage's og:title/
+  twitter:title with " | Intelligent Textbook" when the page's own title is
+  under 40 characters, and falls back to `img/cover.png` for the homepage
+  image when no `image:` frontmatter is set. All three behaviors are
+  preserved here so this port doesn't silently drop them. (In practice
+  docs/index.md already declares `image: img/cover.png` explicitly, so the
+  fallback is a safety net, not the live path.)
+
+  `image:` frontmatter must be docs/-relative with no leading "/" --
+  config.site_url already ends in one, so a leading slash on `image:` would
+  produce a double slash in the published URL. See conversion-plan.md /
+  fleet-rollout-status.md in zensical-test for the fuller rationale.
+
+  NOTE: use `page.canonical_url == config.site_url` rather than
+  `page.is_homepage` to detect the homepage -- confirmed across the fleet
+  rollout that `is_homepage` is not reliable across both builders.
+#}
+{% block extrahead %}
+  {{ super() }}
+  {% set is_home = page and page.canonical_url == config.site_url %}
+  {% set social_title = (page.meta.title if page and page.meta and page.meta.title else (page.title if page else config.site_name)) %}
+  {% if is_home and social_title and (social_title | length) < 40 %}
+    {% set social_title = social_title ~ " | Intelligent Textbook" %}
+  {% endif %}
+  {% set social_description = (page.meta.description if page and page.meta and page.meta.description else config.site_description) %}
+  {% set image = (page.meta.image if page and page.meta and page.meta.image else None) %}
+  {% if not image and is_home %}
+    {% set image = "img/cover.png" %}
+  {% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ social_title }}">
+  <meta property="og:description" content="{{ social_description }}">
+  {% if page %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  {% if image %}<meta property="og:image" content="{{ config.site_url ~ image }}">{% endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ social_title }}">
+  <meta name="twitter:description" content="{{ social_description }}">
+  {% if image %}<meta name="twitter:image" content="{{ config.site_url ~ image }}">{% endif %}
+{% endblock %}

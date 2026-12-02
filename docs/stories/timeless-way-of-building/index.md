@@ -1,7 +1,7 @@
 ---
 title: The Quality Without a Name - Christopher Alexander's Timeless Way
 description: A graphic-novel story of how Christopher Alexander turned a mathematician's training and a builder's hunger for living places into The Timeless Way of Building.
-image: /stories/timeless-way-of-building/cover.png
+image: stories/timeless-way-of-building/cover.png
 og:image: /stories/timeless-way-of-building/cover.png
 twitter:image: /stories/timeless-way-of-building/cover.png
 social:

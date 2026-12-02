@@ -1,7 +1,7 @@
 ---
 title: "Ground Temperature versus Depth Explorer"
 description: "Students use the damped seasonal temperature model to find the swing at 10 feet, the depth where the swing falls to 2 F in two soils, and the date of the coldest soil at 10 feet, then compare soils and sites with four seasonal curves and a depth marker."
-image: /sims/ground-temperature-depth-explorer/ground-temperature-depth-explorer.png
+image: sims/ground-temperature-depth-explorer/ground-temperature-depth-explorer.png
 og:image: /sims/ground-temperature-depth-explorer/ground-temperature-depth-explorer.png
 twitter:image: /sims/ground-temperature-depth-explorer/ground-temperature-depth-explorer.png
 social:

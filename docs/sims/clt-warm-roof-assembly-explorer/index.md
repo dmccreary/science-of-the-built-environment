@@ -1,7 +1,7 @@
 ---
 title: "CLT Warm Roof Assembly Explorer"
 description: "Students predict what follows when each of the four layers of a cross-laminated timber warm roof is removed, then drag the outdoor temperature to see how the foam keeps the timber deck above the dew point."
-image: /sims/clt-warm-roof-assembly-explorer/clt-warm-roof-assembly-explorer.png
+image: sims/clt-warm-roof-assembly-explorer/clt-warm-roof-assembly-explorer.png
 og:image: /sims/clt-warm-roof-assembly-explorer/clt-warm-roof-assembly-explorer.png
 twitter:image: /sims/clt-warm-roof-assembly-explorer/clt-warm-roof-assembly-explorer.png
 social:

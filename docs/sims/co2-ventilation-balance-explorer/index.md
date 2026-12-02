@@ -1,7 +1,7 @@
 ---
 title: "Classroom CO2 Ventilation Balance Explorer"
 description: "Students calculate the steady-state carbon dioxide level in a classroom from the number of occupants and the outdoor airflow, find the airflow that holds a target, and see why a sensor next to a supply grille can hide a problem."
-image: /sims/co2-ventilation-balance-explorer/co2-ventilation-balance-explorer.png
+image: sims/co2-ventilation-balance-explorer/co2-ventilation-balance-explorer.png
 og:image: /sims/co2-ventilation-balance-explorer/co2-ventilation-balance-explorer.png
 twitter:image: /sims/co2-ventilation-balance-explorer/co2-ventilation-balance-explorer.png
 social:

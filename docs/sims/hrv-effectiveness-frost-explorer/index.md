@@ -1,7 +1,7 @@
 ---
 title: "HRV Effectiveness and Frost Explorer"
 description: "Students calculate the supply-air temperature and the ventilation heating load removed by a balanced heat recovery ventilator from its effectiveness, airflow, and the outdoor temperature, then find the outdoor temperatures at which the core would frost."
-image: /sims/hrv-effectiveness-frost-explorer/hrv-effectiveness-frost-explorer.png
+image: sims/hrv-effectiveness-frost-explorer/hrv-effectiveness-frost-explorer.png
 og:image: /sims/hrv-effectiveness-frost-explorer/hrv-effectiveness-frost-explorer.png
 twitter:image: /sims/hrv-effectiveness-frost-explorer/hrv-effectiveness-frost-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Battery Backup Run-Time Explorer"
 description: "Students calculate how long a 13.5 kWh home battery carries a chosen set of loads, discover that a load above the inverter rating trips the system however much energy remains, and then explore battery size, inverter size, and large loads such as a vehicle charger."
-image: /sims/battery-backup-runtime-explorer/battery-backup-runtime-explorer.png
+image: sims/battery-backup-runtime-explorer/battery-backup-runtime-explorer.png
 og:image: /sims/battery-backup-runtime-explorer/battery-backup-runtime-explorer.png
 twitter:image: /sims/battery-backup-runtime-explorer/battery-backup-runtime-explorer.png
 social:

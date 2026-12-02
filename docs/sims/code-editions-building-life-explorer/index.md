@@ -1,7 +1,7 @@
 ---
 title: "Code Editions and Building Life Explorer"
 description: "Students calculate how many code editions are published during a building's life and how many times a roof membrane and a heat pump are replaced, then change the building life to see which parts stay for the whole life."
-image: /sims/code-editions-building-life-explorer/code-editions-building-life-explorer.png
+image: sims/code-editions-building-life-explorer/code-editions-building-life-explorer.png
 og:image: /sims/code-editions-building-life-explorer/code-editions-building-life-explorer.png
 twitter:image: /sims/code-editions-building-life-explorer/code-editions-building-life-explorer.png
 social:

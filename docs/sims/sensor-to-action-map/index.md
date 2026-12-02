@@ -1,7 +1,7 @@
 ---
 title: "Sensor-to-Action Map"
 description: "Students match six building inputs, five sensors and one utility price signal, to the control action each should drive, see each link marked correct or incorrect with the reason, and then open any node to read what it measures and what its action does."
-image: /sims/sensor-to-action-map/sensor-to-action-map.png
+image: sims/sensor-to-action-map/sensor-to-action-map.png
 og:image: /sims/sensor-to-action-map/sensor-to-action-map.png
 twitter:image: /sims/sensor-to-action-map/sensor-to-action-map.png
 social:

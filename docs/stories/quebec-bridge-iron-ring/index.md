@@ -1,7 +1,7 @@
 ---
 title: The Ring and the Bridge - Quebec 1907 and the Engineer's Iron Ring
 description: A graphic-novel story of the 1907 Quebec Bridge failure, the Kahnawake ironworkers who built it, and the Iron Ring that reminds Canadian engineers of their responsibility.
-image: /stories/quebec-bridge-iron-ring/cover.png
+image: stories/quebec-bridge-iron-ring/cover.png
 og:image: /stories/quebec-bridge-iron-ring/cover.png
 twitter:image: /stories/quebec-bridge-iron-ring/cover.png
 social:

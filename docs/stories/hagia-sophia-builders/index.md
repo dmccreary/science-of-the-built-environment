@@ -1,7 +1,7 @@
 ---
 title: A Dome Like Heaven - Anthemius and Isidore Build Hagia Sophia
 description: A graphic-novel story of two Byzantine geometers who raised Hagia Sophia in under six years, saw its dome fall in an earthquake, and rebuilt it as a lesson in learning from failure.
-image: /stories/hagia-sophia-builders/cover.png
+image: stories/hagia-sophia-builders/cover.png
 og:image: /stories/hagia-sophia-builders/cover.png
 twitter:image: /stories/hagia-sophia-builders/cover.png
 social:

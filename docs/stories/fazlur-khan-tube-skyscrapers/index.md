@@ -1,7 +1,7 @@
 ---
 title: The Building as a Tube - Fazlur Khan's Skyscraper Revolution
 description: A graphic-novel story of how Fazlur Rahman Khan, a boy from Dhaka, found that wind, not gravity, limits tall buildings, and invented the tube that let skyscrapers soar.
-image: /stories/fazlur-khan-tube-skyscrapers/cover.png
+image: stories/fazlur-khan-tube-skyscrapers/cover.png
 og:image: /stories/fazlur-khan-tube-skyscrapers/cover.png
 twitter:image: /stories/fazlur-khan-tube-skyscrapers/cover.png
 social:

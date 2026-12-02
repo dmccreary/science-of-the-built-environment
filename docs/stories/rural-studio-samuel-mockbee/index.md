@@ -1,7 +1,7 @@
 ---
 title: The $20,000 House - Sambo Mockbee and the Rural Studio
 description: A graphic-novel story of how architect Samuel Mockbee sent Auburn students to Hale County, Alabama, to build dignified homes from hay bales, tires, and windshields.
-image: /stories/rural-studio-samuel-mockbee/cover.png
+image: stories/rural-studio-samuel-mockbee/cover.png
 og:image: /stories/rural-studio-samuel-mockbee/cover.png
 twitter:image: /stories/rural-studio-samuel-mockbee/cover.png
 social:

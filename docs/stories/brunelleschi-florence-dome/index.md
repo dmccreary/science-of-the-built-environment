@@ -1,7 +1,7 @@
 ---
 title: The Dome Without a Frame - Brunelleschi's Impossible Dome
 description: A graphic-novel story of how goldsmith Filippo Brunelleschi, with no formal architectural training, raised Florence Cathedral's vast brick dome without a wooden frame.
-image: /stories/brunelleschi-florence-dome/cover.png
+image: stories/brunelleschi-florence-dome/cover.png
 og:image: /stories/brunelleschi-florence-dome/cover.png
 twitter:image: /stories/brunelleschi-florence-dome/cover.png
 social:

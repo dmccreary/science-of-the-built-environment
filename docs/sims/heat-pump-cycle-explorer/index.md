@@ -1,7 +1,7 @@
 ---
 title: "Heat Pump Cycle Explorer"
 description: "Students walk through the five parts of a heat pump, predict what happens to the refrigerant and which way heat flows at each, and then switch between heating and cooling mode to watch the indoor and outdoor coils trade roles."
-image: /sims/heat-pump-cycle-explorer/heat-pump-cycle-explorer.png
+image: sims/heat-pump-cycle-explorer/heat-pump-cycle-explorer.png
 og:image: /sims/heat-pump-cycle-explorer/heat-pump-cycle-explorer.png
 twitter:image: /sims/heat-pump-cycle-explorer/heat-pump-cycle-explorer.png
 social:

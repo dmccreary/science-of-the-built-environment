@@ -1,7 +1,7 @@
 ---
 title: Mud, Vaults, and a Village - Hassan Fathy's Architecture for the Poor
 description: A graphic-novel story of how Hassan Fathy learned to vault mud brick from Nubian masons, built New Gourna in Egypt, and turned its hard lessons into Architecture for the Poor.
-image: /stories/hassan-fathy-mud-brick/cover.png
+image: stories/hassan-fathy-mud-brick/cover.png
 og:image: /stories/hassan-fathy-mud-brick/cover.png
 twitter:image: /stories/hassan-fathy-mud-brick/cover.png
 social:

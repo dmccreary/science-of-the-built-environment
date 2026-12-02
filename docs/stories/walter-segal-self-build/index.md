@@ -1,7 +1,7 @@
 ---
 title: Houses Anyone Can Build - Walter Segal's Self-Build Method
 description: A graphic-novel story of how architect Walter Segal turned standard timber and sheet sizes into a bolt-together house system that families on a London council waiting list built themselves.
-image: /stories/walter-segal-self-build/cover.png
+image: stories/walter-segal-self-build/cover.png
 og:image: /stories/walter-segal-self-build/cover.png
 twitter:image: /stories/walter-segal-self-build/cover.png
 social:

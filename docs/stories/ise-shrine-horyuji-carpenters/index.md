@@ -1,7 +1,7 @@
 ---
 title: The Shrine That Is Always New - Nishioka and the Temple Carpenters
 description: A graphic-novel story of how Ise Shrine's twenty-year rebuilding and master carpenter Tsunekazu Nishioka's work at Hōryū-ji show how Japanese carpenters keep wooden buildings alive for centuries.
-image: /stories/ise-shrine-horyuji-carpenters/cover.png
+image: stories/ise-shrine-horyuji-carpenters/cover.png
 og:image: /stories/ise-shrine-horyuji-carpenters/cover.png
 twitter:image: /stories/ise-shrine-horyuji-carpenters/cover.png
 social:

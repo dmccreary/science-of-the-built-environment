@@ -1,7 +1,7 @@
 ---
 title: "Structural span ranges"
 description: "Students set a span and see which framing systems can reach it, which are in their typical range, and which are possible but unusual."
-image: /sims/structural-span-range-explorer/structural-span-range-explorer.png
+image: sims/structural-span-range-explorer/structural-span-range-explorer.png
 og:image: /sims/structural-span-range-explorer/structural-span-range-explorer.png
 twitter:image: /sims/structural-span-range-explorer/structural-span-range-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Rooftop PV Monthly Production Explorer"
 description: "Students predict which months a 7 kW rooftop array makes more electricity than a house uses, see monthly production beside monthly load, find the smallest array that covers the annual load, and then explore array size, derate, annual use, and a winter-heavy load."
-image: /sims/pv-monthly-production-explorer/pv-monthly-production-explorer.png
+image: sims/pv-monthly-production-explorer/pv-monthly-production-explorer.png
 og:image: /sims/pv-monthly-production-explorer/pv-monthly-production-explorer.png
 twitter:image: /sims/pv-monthly-production-explorer/pv-monthly-production-explorer.png
 social:

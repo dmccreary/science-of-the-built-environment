@@ -1,7 +1,7 @@
 ---
 title: The School in the Clay - Francis Kéré's Gando Primary School
 description: A graphic-novel story of how Francis Kéré, the first child from Gando to attend school, became an architect and built a clay school that stays cool, with his whole village.
-image: /stories/francis-kere-gando-school/cover.png
+image: stories/francis-kere-gando-school/cover.png
 og:image: /stories/francis-kere-gando-school/cover.png
 twitter:image: /stories/francis-kere-gando-school/cover.png
 social:

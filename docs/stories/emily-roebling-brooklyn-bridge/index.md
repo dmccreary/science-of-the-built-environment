@@ -1,7 +1,7 @@
 ---
 title: The Woman on the Bridge - Emily Roebling and the Brooklyn Bridge
 description: A graphic-novel story of how Emily Warren Roebling taught herself bridge engineering, carried her ailing husband's plans to the builders, and helped finish the Brooklyn Bridge in 1883.
-image: /stories/emily-roebling-brooklyn-bridge/cover.png
+image: stories/emily-roebling-brooklyn-bridge/cover.png
 og:image: /stories/emily-roebling-brooklyn-bridge/cover.png
 twitter:image: /stories/emily-roebling-brooklyn-bridge/cover.png
 social:

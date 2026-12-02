@@ -1,7 +1,7 @@
 ---
 title: "Heat Pump COP and Lift Explorer"
 description: "Students calculate the Carnot limit on a heat pump's COP from the outdoor and supply temperatures in kelvin, then explore how lift, the fraction of the limit achieved, and fuel prices change the cost of delivering 100,000 Btu with a heat pump, a gas furnace, and electric resistance."
-image: /sims/heat-pump-cop-lift-explorer/heat-pump-cop-lift-explorer.png
+image: sims/heat-pump-cop-lift-explorer/heat-pump-cop-lift-explorer.png
 og:image: /sims/heat-pump-cop-lift-explorer/heat-pump-cop-lift-explorer.png
 twitter:image: /sims/heat-pump-cop-lift-explorer/heat-pump-cop-lift-explorer.png
 social:

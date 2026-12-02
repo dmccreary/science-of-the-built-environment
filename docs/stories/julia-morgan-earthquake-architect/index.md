@@ -1,7 +1,7 @@
 ---
 title: The Bell Tower That Stood - Julia Morgan's Concrete Proof
 description: A graphic-novel story of how engineer-architect Julia Morgan broke into Paris's top school, built a reinforced concrete bell tower, and watched it stand through the 1906 earthquake.
-image: /stories/julia-morgan-earthquake-architect/cover.png
+image: stories/julia-morgan-earthquake-architect/cover.png
 og:image: /stories/julia-morgan-earthquake-architect/cover.png
 twitter:image: /stories/julia-morgan-earthquake-architect/cover.png
 social:

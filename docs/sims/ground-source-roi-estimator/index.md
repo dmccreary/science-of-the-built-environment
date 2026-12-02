@@ -1,7 +1,7 @@
 ---
 title: "Ground-Source ROI Estimator"
 description: "Students compare the monthly heating and cooling cost of a typical Minnesota home with a standard air intake against the same home with a buried earth-tube intake, then judge the installed cost, simple payback, and 30-year return on investment as the pipe length changes."
-image: /sims/ground-source-roi-estimator/ground-source-roi-estimator.png
+image: sims/ground-source-roi-estimator/ground-source-roi-estimator.png
 og:image: /sims/ground-source-roi-estimator/ground-source-roi-estimator.png
 twitter:image: /sims/ground-source-roi-estimator/ground-source-roi-estimator.png
 social:

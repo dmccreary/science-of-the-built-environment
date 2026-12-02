@@ -1,7 +1,7 @@
 ---
 title: "AI Claim Audit Drill"
 description: "Students judge ten technical statements written by an AI assistant as correct or incorrect against the physics and facts in Appendices A through H, see the reason and the appendix to check after each, and review the statements they got wrong."
-image: /sims/ai-claim-audit-drill/ai-claim-audit-drill.png
+image: sims/ai-claim-audit-drill/ai-claim-audit-drill.png
 og:image: /sims/ai-claim-audit-drill/ai-claim-audit-drill.png
 twitter:image: /sims/ai-claim-audit-drill/ai-claim-audit-drill.png
 social:
